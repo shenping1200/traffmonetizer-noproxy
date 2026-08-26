@@ -1,0 +1,5 @@
+# Force LF line endings for shell scripts -- alpine's busybox sh is
+# sensitive to stray \r in CRLF line endings and Back4app's build
+# runs as the default Windows git autocrlf can re-introduce them.
+*.sh        text eol=lf
+Dockerfile  text eol=lf
